@@ -9,22 +9,18 @@ Our Own. It's an independent project; see the
 [README](https://github.com/kyrielie/nectar#readme) for details on what
 it does and doesn't do with your data.
 
-## What you'll need
+## What you'll need (because Apple is terrible, support sideloading!)
 
 - An iPhone or iPad on iOS/iPadOS 17 or later.
-- **AltStore PAL** (recommended — no Mac/PC required, works entirely
-  on-device) or classic **AltStore + AltServer** on a computer on the
-  same Wi-Fi network. Get either from [altstore.io](https://altstore.io).
-- An Apple ID. A **free** Apple ID works but comes with two limits from
-  Apple, not from Nectar or AltStore:
+- Classic **AltStore + AltServer** on a computer on the
+  same Wi-Fi network. Get either from [altstore.io](https://altstore.io). OR **AltStore PAL** (Available only in the European Union, Japan, & Brazil. — no Mac/PC required, works entirely
+  on-device)
+- An Apple ID.
   - Apps installed this way re-sign and expire after **7 days** — AltStore
     will re-sign it automatically if you open the AltStore app (or
     AltServer, on the classic flow) at least once in that window with
     your device online.
   - A free account can only have **3 sideloaded apps** installed at once.
-  - A **paid Apple Developer account** ($99/year) removes both limits
-    (90-day expiry, no 3-app cap) — worth it if you sideload more than
-    Nectar, not required just for this.
 
 ## 1. Install AltStore
 
