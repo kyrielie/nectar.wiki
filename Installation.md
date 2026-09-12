@@ -81,3 +81,8 @@ continue below.
 If none of that resolves it, open an issue on the
 [main repo](https://github.com/kyrielie/nectar/issues) with the error
 message and whether you're on AltStore PAL or classic AltStore.
+
+
+## Advanced
+
+Use SideStore + LocalDevVPN and set up a shortcut to refresh the app every week! This is the most convenient way to run Nectar. If you need more than 3 apps (2, since the SideStore/AltStore takes one of the slots) use LiveContainer. 
