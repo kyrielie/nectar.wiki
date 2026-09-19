@@ -8,21 +8,21 @@ How to access settings:
 
 ## Feeds
 
-Import feeds expect OPML file. This a list of all the feed urls you have.
-Create OPML using export feeds.
-Export articles dumps all saved works in CSV or sqlite format.
-Feed transfer format applies only to Ambrosia linking.
+- Import OPML: import many shelves at once.
+- Export OPML: export a text document of all the AO3 links for your entire library.
+- Export library: dumps all saved works in CSV or sqlite format.
+- Transfer format applies only to Ambrosia linking. I think sqlite transfer might still be broken. There's hidden support for OPDS catalogs but I haven't exposed it or tested it.
 
 ## Timeline
 
-Sort by is global for all timelines.
-Group by feed only applies in Smart feeds.
-Not sure what Clear Read Articles does, inherited from NNW. Doesn't delete data.
-Timeline layout gives options for how much detail you want to see in timeline.
-Last updated label doesn't make sense for most feeds so it is off by default.
+- Sort by is global for all timelines.
+- Group by shelf only applies in Smart shelves.
+- Not sure what Clear Read Works does, inherited from NNW. Doesn't delete data.
+- Timeline layout gives options for how much detail you want to see in timeline.
+- Last updated label doesn't make sense for most feeds so it is off by default.
 
 ## Articles
-Select custom themes.
+- Select custom themes.
 
 ### Reading Gestures & Layout
 
