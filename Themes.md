@@ -1,0 +1,3 @@
+Nectar should be compatible with any NetNewsWire theme, however AO3 works have specific formatting that default NetNewsWire themes do not touch. 
+
+Instructions for creating a Nectar theme to be written out soon...
