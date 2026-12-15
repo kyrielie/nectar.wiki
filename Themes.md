@@ -1,22 +1,31 @@
-Nectar should be compatible with any NetNewsWire theme, however AO3 works have specific formatting that default NetNewsWire themes do not touch. 
+# Themes
 
-## NetNewsWire themes:
+Nectar uses NetNewsWire's `.nnwtheme` bundle format, extended with AO3-aware preface and metadata styling.
 
-- https://paiji.github.io/NetNewsWire-themes-collection/ from https://github.com/PaiJi/NetNewsWire-themes-collection
-- https://www.shannonkay.com/themes/
-- https://github.com/rexarski/netnewswire-themes/
-- https://github.com/tw93/MiaoYan-NetNewsWire-Theme
+## Theme Gallery
 
+Browse and install 20+ themes designed specifically for Nectar at the **[Nectar Theme Gallery](https://kyrielie.github.io/nectar/themes/)**.
 
-The basic structure of a theme is the same as a NetNewsWire theme: https://github.com/Ranchero-Software/NetNewsWire/blob/main/Technotes/Themes.md
+## App Chrome vs. Reader Theme
 
-## AO3 Site Skins vs. Nectar themes
+- **Reader Theme (`.nnwtheme`):** Controls typography, margins, and colors inside the article reader.
+- **Accent Color & Surface Palette:** Controls the app's navigation bars, sidebars, and timeline chrome independently of the reader theme.
+- **Badge Colors:** Controls timeline rating, category, and warning pill colors.
 
-Not compatible at all. You need to completely recode them for NetNewsWire. I might add a way to decode an AO3 site skin, but the process for installing those are pretty complicated anyways.
+## NetNewsWire Theme Compatibility
 
-Note to self, check out some more site skins here: https://archiveofourown.org/works?commit=Sort+and+Filter&work_search%5Bsort_column%5D=kudos_count&work_search%5Bother_tag_names%5D=&work_search%5Bexcluded_tag_names%5D=&work_search%5Bcrossover%5D=&work_search%5Bcomplete%5D=&work_search%5Bwords_from%5D=&work_search%5Bwords_to%5D=&work_search%5Bdate_from%5D=&work_search%5Bdate_to%5D=&work_search%5Bquery%5D=&work_search%5Blanguage_id%5D=&tag_id=AO3+Site+Skins
+Nectar is compatible with standard NetNewsWire themes, though third-party NetNewsWire themes won't style AO3-specific preface blocks unless updated for Nectar's CSS hooks.
 
+Community NetNewsWire theme collections:
+- [PaiJi/NetNewsWire-themes-collection](https://github.com/PaiJi/NetNewsWire-themes-collection)
+- [shannonkay.com/themes](https://www.shannonkay.com/themes/)
+- [rexarski/netnewswire-themes](https://github.com/rexarski/netnewswire-themes/)
+- [MiaoYan-NetNewsWire-Theme](https://github.com/tw93/MiaoYan-NetNewsWire-Theme)
 
-## Building a new theme
+## AO3 Site Skins vs. Nectar Themes
 
-Instructions for creating a Nectar theme to be written out soon...
+AO3 site skins are **not** directly compatible with Nectar — they target AO3's web DOM and must be adapted to `.nnwtheme` (`template.html` + `stylesheet.css` + `Info.plist`).
+
+## Creating a Theme
+
+For bundle structure, required keys, CSS tokens (`--nnw-*`), and AO3 preface variables, see `docs/creating-a-theme.md` and `docs/nnwtheme-format.md` in the main repository.
